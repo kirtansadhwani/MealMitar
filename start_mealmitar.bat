@@ -1,0 +1,13 @@
+@echo off
+title MealMitar Launcher
+echo Starting MealMitar Backend (Flask API on port 5000)...
+start "MealMitar Backend (Port 5000)" cmd /k "cd /d D:\MealMitar\backend && .\.venv\Scripts\python.exe run.py"
+
+echo Starting MealMitar Frontend (React/Vite on port 5173)...
+start "MealMitar Frontend (Port 5173)" cmd /k "set PATH=C:\Program Files\nodejs;%PATH% && cd /d D:\MealMitar\frontend && npm.cmd run dev"
+
+echo Waiting for servers to start...
+timeout /t 4 /nobreak > nul
+
+echo Opening MealMitar in your browser...
+start http://localhost:5173
