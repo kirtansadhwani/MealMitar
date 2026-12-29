@@ -1,0 +1,48 @@
+:root {
+  /* Core MealMitar Brand Palette */
+  --mm-primary: #1b6b4a;
+  --mm-primary-hover: #145339;
+  --mm-primary-deep: #0f3f2b;
+  --mm-primary-soft: rgba(27, 107, 74, 0.08);
+  --mm-primary-tint: #eaf4ef;
+
+  /* Warm Saffron / Amber Accent */
+  --mm-saffron: #f59e0b;
+  --mm-saffron-hover: #d97706;
+  --mm-saffron-soft: #fff7e6;
+
+  /* Urgency & Semantic States */
+  --mm-amber: #d97706;
+  --mm-amber-soft: #fef3c7;
+
+  --mm-danger: #dc2626;
+  --mm-danger-soft: #fee2e2;
+
+  --mm-info: #2563eb;
+  --mm-info-soft: #eff6ff;
+
+  /* UN SDG Colors */
+  --mm-sdg1: #e5243b;
+  --mm-sdg2: #dda63a;
+  --mm-sdg12: #bf8b2e;
+
+  /* Soft Cream / Off-White Canvas & Charcoal Ink */
+  --mm-bg: #f9faf8;
+  --mm-surface: #ffffff;
+  --mm-surface-warm: #f3f5f1;
+  --mm-border: #e2e8e4;
+  --mm-ink: #1e293b;
+  --mm-muted: #475569;
+
+  /* Typography */
+  --mm-font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --mm-font-body: "Open Sans", system-ui, -apple-system, sans-serif;
+
+  /* Radii, Transitions & Elevation */
+  --mm-radius-sm: 8px;
+  --mm-radius-md: 14px;
+  --mm-radius-lg: 20px;
+  --mm-transition: 0.3s ease;
+  --mm-shadow-sm: 0 2px 8px rgba(30, 41, 59, 0.05);
+  --mm-shadow-md: 0 12px 28px rgba(30, 41, 59, 0.1);
+}
